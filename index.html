@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guarda Roupa: painel da loja</title>
+<meta name="description" content="Vendas, faturamento, estoque, clientes e contas da loja em um só lugar.">
+<meta name="theme-color" content="#57ca02">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta property="og:title" content="Guarda Roupa: painel da loja">
+<meta property="og:description" content="Vendas, faturamento, estoque, clientes e contas em um só lugar.">
+<meta property="og:image" content="https://barko019.github.io/guarda-roupa/img/capa.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icone-192.png"><link rel="apple-touch-icon" href="img/icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="kit/motion-kit.css"><link rel="stylesheet" href="app.css">
+</head>
+<body class="mk">
+<div id="abertura" hidden>
+  <div class="ab-fundo"></div><div class="ab-pecas"></div>
+  <button class="porta esq" aria-label="Abrir o guarda-roupa"><b>Guarda</b><i class="macaneta"></i></button>
+  <button class="porta dir" tabindex="-1" aria-hidden="true"><b>Roupa</b><i class="macaneta"></i></button>
+  <p class="ab-dica">Toque para abrir</p>
+</div>
+<div id="app">
+  <nav id="nav" aria-label="Seções"></nav>
+  <main id="tela" tabindex="-1"></main>
+</div>
+<dialog id="folha"><div class="folha-in"></div></dialog>
+<div id="dica" role="status" hidden></div>
+<div id="avisos" aria-live="polite"></div>
+<input type="file" id="arquivo" hidden>
+<script src="kit/sound-kit.js"></script><script src="kit/motion-kit.js"></script>
+<script src="js/dados.js"></script><script src="js/graf.js"></script><script src="js/app.js"></script>
+</body>
+</html>
